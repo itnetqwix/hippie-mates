@@ -1,0 +1,111 @@
+/* Cute Retro 60s/70s Hippie Mates Theme Tokens & Playful Surfaces */
+
+:root {
+  --hm-forest-deep: #0b2414;
+  --hm-forest-dark: #10321c;
+  --hm-forest-card: #174326;
+  --hm-forest-border: #2c6d40;
+  --hm-cream: #fcf5e6;
+  --hm-cream-soft: #fffaf0;
+  --hm-cream-warm: #f3e4c3;
+  --hm-gold: #f6bd27;
+  --hm-gold-bright: #ffd95e;
+  --hm-pink: #ff3d8b;
+  --hm-pink-soft: #ff77ae;
+  --hm-orange: #ff7a29;
+  --hm-purple: #8538f2;
+  --hm-purple-deep: #6821cf;
+  --hm-teal: #17a585;
+  --hm-leaf: #62c44d;
+  --hm-ink: #162a1b;
+  --hm-ink-muted: #4b6150;
+}
+
+.hm-parchment {
+  background-color: var(--hm-cream);
+  background-image:
+    radial-gradient(circle at 8% 14%, rgba(255, 217, 94, 0.24) 0%, transparent 42%),
+    radial-gradient(circle at 92% 84%, rgba(255, 119, 174, 0.14) 0%, transparent 42%),
+    radial-gradient(circle at 85% 15%, rgba(98, 196, 77, 0.12) 0%, transparent 38%),
+    radial-gradient(rgba(22, 42, 27, 0.03) 1.2px, transparent 0);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 22px 22px;
+}
+
+.hm-forest-texture {
+  background-color: var(--hm-forest-dark);
+  background-image:
+    radial-gradient(circle at 14% 16%, rgba(98, 196, 77, 0.18) 0%, transparent 42%),
+    radial-gradient(circle at 86% 22%, rgba(255, 61, 139, 0.1) 0%, transparent 36%),
+    radial-gradient(circle at 82% 85%, rgba(246, 189, 39, 0.14) 0%, transparent 40%);
+}
+
+.hm-hero-glow {
+  background:
+    radial-gradient(circle at 18% 35%, rgba(98, 196, 77, 0.28) 0%, transparent 46%),
+    radial-gradient(circle at 78% 28%, rgba(255, 217, 94, 0.24) 0%, transparent 42%),
+    radial-gradient(circle at 52% 88%, rgba(255, 61, 139, 0.14) 0%, transparent 45%),
+    linear-gradient(180deg, #0d2b17 0%, #12371e 52%, #0b2414 100%);
+}
+
+.hm-cute-sticker {
+  box-shadow:
+    0 10px 24px -8px rgba(7, 22, 12, 0.45),
+    0 0 0 3px rgba(255, 250, 240, 0.9);
+}
+
+.hm-retro-shadow {
+  box-shadow:
+    0 20px 44px -14px rgba(5, 18, 9, 0.55),
+    0 0 0 1px rgba(255, 217, 94, 0.2);
+}
+
+.hm-cream-card-shadow {
+  box-shadow:
+    0 24px 50px -16px rgba(5, 18, 9, 0.45),
+    0 0 0 3px rgba(255, 217, 94, 0.35),
+    inset 0 2px 0 rgba(255, 255, 255, 0.85);
+}
+
+@keyframes hm-float-slow {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(4deg);
+  }
+}
+
+@keyframes hm-float-reverse {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-6px) rotate(3deg);
+  }
+}
+
+@keyframes hm-pulse-soft {
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 0.94;
+  }
+  50% {
+    transform: scale(1.07);
+    opacity: 1;
+  }
+}
+
+.hm-animate-float {
+  animation: hm-float-slow 5.5s ease-in-out infinite;
+}
+
+.hm-animate-float-reverse {
+  animation: hm-float-reverse 6.2s ease-in-out infinite;
+}
+
+.hm-animate-pulse-soft {
+  animation: hm-pulse-soft 3.4s ease-in-out infinite;
+}

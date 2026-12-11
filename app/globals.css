@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@import "../styles/hippie-theme.css";
+
+@theme inline {
+  --font-display: "Tiempos Headline", var(--font-tiempos-fallback), Georgia, serif;
+  --font-sans: "Modern Era", var(--font-modern-era-fallback), system-ui, -apple-system, sans-serif;
+  --font-groovy: var(--font-shrikhand), "Tiempos Headline", Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: "Modern Era", var(--font-modern-era-fallback), system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: var(--hm-forest-deep);
+  color: #fbf6eb;
+  font-family: "Modern Era", var(--font-modern-era-fallback), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #ff3d8b;
+  color: #ffffff;
+}
