@@ -46,7 +46,7 @@ export function CommunityLifestyleSection() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <SectionHeading
           title="Community & Lifestyle"
-          subtitle="Six vibrant expressions of life inside the Hippie Mates world—celebrating freedom, curiosity, nature, and soulful company."
+          subtitle="Six vibrant expressions of life inside the Hippie Mates world, celebrating freedom, curiosity, nature, and soulful company."
           tone="light"
         />
 

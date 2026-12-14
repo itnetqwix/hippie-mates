@@ -58,7 +58,7 @@ export interface InfoModalContent {
 export const NAV_LINKS: NavLinkItem[] = [
   { label: "Home", href: "#home" },
   { label: "Discover", href: "#discover" },
-  { label: "Why Hippie Mates?", href: "#why-hippie-mates" },
+  { label: "Why Hippie Mates?", href: "#whyhippiemates" },
   { label: "Community", href: "#community" },
   { label: "About", href: "#about" },
 ];
@@ -121,7 +121,7 @@ export const HOW_IT_WORKS_STEPS: HowItWorksStep[] = [
     stepNumber: "02",
     title: "Join the Community",
     description:
-      "Celebrate your passions—from acoustic campfires and botanical wellness to sunlit outdoor wanderings.",
+      "Celebrate your passions, from acoustic campfires and botanical wellness to sunlit outdoor wanderings.",
     accent: "pink",
     tag: "Share Your Spark",
   },
@@ -237,7 +237,7 @@ export const LIFESTYLE_PANELS: LifestylePanelItem[] = [
     title: "Open-Minded People",
     tagline: "Come curious, stay authentic",
     description:
-      "Every story matters here—embrace creativity, kindness, and genuine curiosity without rigid boxes or labels.",
+      "Every story matters here. Embrace creativity, kindness, and genuine curiosity without rigid boxes or labels.",
     image: "/images/lifestyle-circle.jpg",
     imageAlt: "Diverse group of smiling friends gathered around a glowing campfire in a twilight forest",
     badge: "Warm Circle",
@@ -288,18 +288,18 @@ export const FOOTER_INFO_TOPICS: Record<string, InfoModalContent> = {
     title: "Welcome to the Hippie Mates Collective",
     subtitle: "Phase 1 Brand Showcase",
     body: "You are previewing the official Hippie Mates brand landing page. Our interactive community and full platform integration are being prepared for the next release phase.",
-    note: "No account creation or external redirect is active on this preview page—stay tuned for our upcoming launch.",
+    note: "No account creation or external redirect is active on this preview page. Stay tuned for our upcoming launch.",
   },
   about: {
     title: "About Hippie Mates",
     subtitle: "Peace • Love • Cannabis • Connection",
-    body: "Hippie Mates celebrates retro 60s & 70s warmth, nature-first living, music, and conscious plant-friendly culture—bringing free spirits together around shared values and authentic good vibes.",
+    body: "Hippie Mates celebrates retro 60s and 70s warmth, nature first living, music, and conscious plant friendly culture, bringing free spirits together around shared values and authentic good vibes.",
     note: "This standalone site introduces the Hippie Mates brand story and visual world.",
   },
   contact: {
     title: "Connect With Us",
     subtitle: "Community Inquiries & Press",
-    body: "Want to collaborate, host a gathering, or learn more about the Hippie Mates collective? Reach our brand team at hello@hippiemates.example.",
+    body: "Want to collaborate, host a gathering, or learn more about the Hippie Mates collective? Reach our brand team at hello@hippiemates.com.",
     note: "Placeholder contact channel for the Phase 1 brand landing preview.",
   },
   privacy: {

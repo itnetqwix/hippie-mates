@@ -1,6 +1,6 @@
-# Hippie Mates — Brand Landing Website
+# Hippie Mates Brand Landing Website
 
-Standalone single-page marketing and brand landing website for **Hippie Mates**, celebrating retro 60s/70s culture, nature, music, cannabis-friendly community, and meaningful connections.
+Standalone single-page marketing and brand landing website for **Hippie Mates** (`hippiemates`, [hippiemates.com](https://hippiemates.com)), celebrating retro 60s/70s culture, nature, music, cannabis-friendly community, and meaningful connections.
 
 ## Tech Stack
 

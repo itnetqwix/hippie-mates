@@ -27,7 +27,7 @@ export function Navbar({ onOpenJoinModal }: NavbarProps) {
         >
           <div className="relative h-12 w-12 shrink-0 transition-transform duration-300 group-hover:scale-108 group-hover:-rotate-3 sm:h-13 sm:w-13">
             <Image
-              src="/images/hippie-mates-logo.png"
+              src="/images/hippiemateslogo.png"
               alt="Hippie Mates Logo"
               fill
               priority

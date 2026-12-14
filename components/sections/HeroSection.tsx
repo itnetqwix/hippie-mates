@@ -63,8 +63,8 @@ export function HeroSection({ onOpenJoinModal }: HeroSectionProps) {
                 color="#ff77ae"
               />
               <Image
-                src="/images/hippie-mates-logo.png"
-                alt="Hippie Mates — Find Your Groovy Partner emblem"
+                src="/images/hippiemateslogo.png"
+                alt="Hippie Mates emblem"
                 fill
                 priority
                 className="relative object-contain drop-shadow-[0_16px_32px_rgba(0,0,0,0.6)]"

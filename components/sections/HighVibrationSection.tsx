@@ -63,8 +63,8 @@ export function HighVibrationSection() {
               </div>
 
               <p className="mx-auto mt-6 max-w-md text-center text-sm font-medium leading-relaxed text-[#dcead9] sm:text-base">
-                When people gather around shared curiosity—live music, open
-                skies, plant wisdom, and honest conversation—magic happens
+                When people gather around shared curiosity, live music, open
+                skies, plant wisdom, and honest conversation, magic happens
                 naturally.
               </p>
             </div>

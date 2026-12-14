@@ -11,7 +11,7 @@ export function FindYourTribeSection() {
         <div className="hm-parchment hm-cream-card-shadow rounded-[2.25rem] border-2 border-[#f3e4c3] px-5 py-10 text-[#162a1b] sm:px-8 sm:py-12 lg:px-10">
           <SectionHeading
             title="Find Your Tribe"
-            subtitle="Every path brings its own rhythm—meet the creative, earthy, and sunlit spirits who give our collective its color."
+            subtitle="Every path brings its own rhythm. Meet the creative, earthy, and sunlit spirits who give our collective its color."
             tone="dark"
           />
 

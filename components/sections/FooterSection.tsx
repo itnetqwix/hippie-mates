@@ -21,7 +21,7 @@ export function FooterSection({ onOpenTopic }: FooterSectionProps) {
             <div className="flex items-center gap-3.5">
               <div className="relative h-16 w-16 shrink-0">
                 <Image
-                  src="/images/hippie-mates-logo.png"
+                  src="/images/hippiemateslogo.png"
                   alt="Hippie Mates Logo"
                   fill
                   className="object-contain"
@@ -72,7 +72,7 @@ export function FooterSection({ onOpenTopic }: FooterSectionProps) {
                 </li>
                 <li>
                   <a
-                    href="#why-hippie-mates"
+                    href="#whyhippiemates"
                     className="transition hover:text-[#ffd95e]"
                   >
                     Why Hippie Mates?

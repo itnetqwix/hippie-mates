@@ -47,7 +47,7 @@ export function JoinPreviewModal({ content, onClose }: JoinPreviewModalProps) {
         <div className="flex items-center gap-3.5">
           <div className="relative h-14 w-14 shrink-0">
             <Image
-              src="/images/hippie-mates-logo.png"
+              src="/images/hippiemateslogo.png"
               alt="Hippie Mates emblem"
               fill
               className="object-contain"

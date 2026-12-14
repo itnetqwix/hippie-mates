@@ -18,7 +18,7 @@ const CARD_ACCENT_STYLES: Record<WhyFeatureItem["badgeColor"], string> = {
 export function WhyHippieMatesSection() {
   return (
     <section
-      id="why-hippie-mates"
+      id="whyhippiemates"
       className="relative py-8 sm:py-10 lg:py-12"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

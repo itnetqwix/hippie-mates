@@ -25,7 +25,7 @@ const shrikhand = Shrikhand({
 });
 
 export const metadata: Metadata = {
-  title: "Hippie Mates — Find Your Kindred Spirit | Retro Community & Culture",
+  title: "Hippie Mates | Find Your Kindred Spirit",
   description:
     "Share good vibes. Meet like-minded souls. Celebrate freedom, nature, music, and cannabis-friendly connection with the Hippie Mates collective.",
   keywords: [
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     "music festival community",
   ],
   openGraph: {
-    title: "Hippie Mates — Find Your Kindred Spirit",
+    title: "Hippie Mates | Find Your Kindred Spirit",
     description:
       "Share good vibes. Meet like-minded souls. Celebrate freedom, connection and good energy.",
     type: "website",
