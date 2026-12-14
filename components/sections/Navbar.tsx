@@ -4,12 +4,9 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { Menu, Sparkles, X } from "lucide-react";
 import { NAV_LINKS } from "@/lib/landing-data";
+import { RIPSKIS_HIPPIEMATES_URL } from "@/lib/ripskis";
 
-interface NavbarProps {
-  onOpenJoinModal: () => void;
-}
-
-export function Navbar({ onOpenJoinModal }: NavbarProps) {
+export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   const handleLinkClick = () => {
@@ -60,14 +57,13 @@ export function Navbar({ onOpenJoinModal }: NavbarProps) {
 
         {/* Desktop CTA & Mobile Toggle */}
         <div className="flex items-center gap-3">
-          <button
-            type="button"
-            onClick={onOpenJoinModal}
+          <a
+            href={RIPSKIS_HIPPIEMATES_URL}
             className="hidden cursor-pointer items-center gap-2 rounded-full bg-gradient-to-r from-[#ff3d8b] to-[#ff7a29] px-6 py-2.5 text-sm font-bold text-white shadow-[0_8px_22px_rgba(255,61,139,0.38)] ring-2 ring-[#fffaf0]/40 transition hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ffd95e] sm:inline-flex"
           >
             <Sparkles className="h-4 w-4 text-[#ffd95e]" />
             Join Now
-          </button>
+          </a>
 
           <button
             type="button"
@@ -99,17 +95,14 @@ export function Navbar({ onOpenJoinModal }: NavbarProps) {
               </a>
             ))}
           </div>
-          <button
-            type="button"
-            onClick={() => {
-              setMobileOpen(false);
-              onOpenJoinModal();
-            }}
+          <a
+            href={RIPSKIS_HIPPIEMATES_URL}
+            onClick={() => setMobileOpen(false)}
             className="mt-4 flex w-full cursor-pointer items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#ff3d8b] to-[#ff7a29] px-6 py-3.5 text-base font-bold text-white shadow-lg transition hover:brightness-110"
           >
             <Sparkles className="h-4 w-4 text-[#ffd95e]" />
             Join Now
-          </button>
+          </a>
         </nav>
       )}
     </header>

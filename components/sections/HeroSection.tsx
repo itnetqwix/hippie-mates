@@ -10,12 +10,9 @@ import {
   PeaceSymbolIcon,
   RetroFlowerAccent,
 } from "@/components/ui/RetroIllustrations";
+import { RIPSKIS_HIPPIEMATES_URL } from "@/lib/ripskis";
 
-interface HeroSectionProps {
-  onOpenJoinModal: () => void;
-}
-
-export function HeroSection({ onOpenJoinModal }: HeroSectionProps) {
+export function HeroSection() {
   return (
     <section
       id="home"
@@ -84,15 +81,14 @@ export function HeroSection({ onOpenJoinModal }: HeroSectionProps) {
 
             {/* Primary & Secondary CTAs (Zero Purple) */}
             <div className="mt-7 flex flex-col items-center gap-3.5 sm:flex-row lg:items-start">
-              <button
-                type="button"
-                onClick={onOpenJoinModal}
+              <a
+                href={RIPSKIS_HIPPIEMATES_URL}
                 className="group inline-flex cursor-pointer items-center gap-2.5 rounded-full bg-gradient-to-r from-[#ff3d8b] to-[#ff7a29] px-7 py-4 text-sm font-extrabold uppercase tracking-wider text-white shadow-[0_14px_32px_rgba(255,61,139,0.45)] ring-2 ring-[#ffd95e]/80 transition hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ffd95e] sm:text-base"
               >
                 <BotanicalLeafIcon className="h-5 w-5" color="#b8ff94" />
                 <span>JOIN THE COLLECTIVE</span>
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </button>
+              </a>
 
               <a
                 href="#discover"

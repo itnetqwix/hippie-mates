@@ -18,6 +18,8 @@ npm run dev
 
 Open `http://localhost:3000` in your browser.
 
+Join Now, Join the Collective, and Join Hippie Mates open the Hippie Mates page on Ripskis: `https://www.ripskis.com/dating`. Set `NEXT_PUBLIC_RIPSKIS_HIPPIEMATES_URL` to change that address.
+
 ## Verification
 
 ```bash

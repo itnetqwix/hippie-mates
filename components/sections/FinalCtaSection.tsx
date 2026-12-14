@@ -9,12 +9,9 @@ import {
   PeaceSymbolIcon,
   RetroFlowerAccent,
 } from "@/components/ui/RetroIllustrations";
+import { RIPSKIS_HIPPIEMATES_URL } from "@/lib/ripskis";
 
-interface FinalCtaSectionProps {
-  onOpenJoinModal: () => void;
-}
-
-export function FinalCtaSection({ onOpenJoinModal }: FinalCtaSectionProps) {
+export function FinalCtaSection() {
   return (
     <section className="relative py-8 sm:py-12 lg:py-14">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -62,14 +59,13 @@ export function FinalCtaSection({ onOpenJoinModal }: FinalCtaSectionProps) {
             </p>
 
             <div className="mt-8">
-              <button
-                type="button"
-                onClick={onOpenJoinModal}
+              <a
+                href={RIPSKIS_HIPPIEMATES_URL}
                 className="group inline-flex cursor-pointer items-center gap-3 rounded-full bg-gradient-to-r from-[#49b842] to-[#17a585] px-8 py-4 text-sm font-extrabold uppercase tracking-wider text-white shadow-[0_14px_32px_rgba(73,184,66,0.5)] ring-2 ring-[#ffd95e]/85 transition hover:-translate-y-0.5 hover:brightness-110 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#ffd95e] sm:px-10 sm:text-base"
               >
                 <span>JOIN HIPPIE MATES</span>
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-              </button>
+              </a>
             </div>
           </div>
         </div>

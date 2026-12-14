@@ -16,25 +16,21 @@ import { FooterSection } from "@/components/sections/FooterSection";
 export function LandingPageClient() {
   const [modalContent, setModalContent] = useState<InfoModalContent | null>(null);
 
-  const openJoinModal = () => {
-    setModalContent(FOOTER_INFO_TOPICS.join);
-  };
-
   const openInfoTopic = (topicKey: "about" | "contact" | "privacy" | "terms") => {
     setModalContent(FOOTER_INFO_TOPICS[topicKey]);
   };
 
   return (
     <div className="flex min-h-screen flex-col overflow-x-hidden bg-[#091d10]">
-      <Navbar onOpenJoinModal={openJoinModal} />
+      <Navbar />
       <main className="flex-1">
-        <HeroSection onOpenJoinModal={openJoinModal} />
+        <HeroSection />
         <WhyHippieMatesSection />
         <HowItWorksSection />
         <FindYourTribeSection />
         <HighVibrationSection />
         <CommunityLifestyleSection />
-        <FinalCtaSection onOpenJoinModal={openJoinModal} />
+        <FinalCtaSection />
       </main>
       <FooterSection onOpenTopic={openInfoTopic} />
       <JoinPreviewModal
