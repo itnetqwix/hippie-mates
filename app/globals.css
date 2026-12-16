@@ -1,26 +1,137 @@
 @import "tailwindcss";
-@import "../styles/hippie-theme.css";
-
-@theme inline {
-  --font-display: "Tiempos Headline", var(--font-tiempos-fallback), Georgia, serif;
-  --font-sans: "Modern Era", var(--font-modern-era-fallback), system-ui, -apple-system, sans-serif;
-  --font-groovy: var(--font-shrikhand), "Tiempos Headline", Georgia, serif;
-}
 
 html {
   scroll-behavior: smooth;
-  font-family: "Modern Era", var(--font-modern-era-fallback), system-ui, -apple-system, sans-serif;
 }
 
 body {
-  background-color: var(--hm-forest-deep);
-  color: #fbf6eb;
-  font-family: "Modern Era", var(--font-modern-era-fallback), system-ui, -apple-system, sans-serif;
+  background-color: #082a19;
+  color: #fff4da;
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection {
-  background-color: #ff3d8b;
+  background-color: #f01879;
   color: #ffffff;
+}
+
+.hm-new-root {
+  --hm-forest-deep: #082a19;
+  --hm-forest: #10452d;
+  --hm-forest-card: #0b2d1b;
+  --hm-emerald: #20864e;
+  --hm-leaf: #70b94b;
+  --hm-yellow: #ffd447;
+  --hm-cream: #fff4da;
+  --hm-cream-warm: #f4e2bc;
+  --hm-pink: #f01879;
+  --hm-orange: #ff8745;
+  --hm-purple: #8654b9;
+
+  background-color: #082a19;
+  color: #fff4da;
+  font-family: var(--font-hm-dm), system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.hm-font-display {
+  font-family: var(--font-hm-bowlby), var(--font-hm-lilita), Impact, sans-serif;
+}
+
+.hm-font-groovy {
+  font-family: var(--font-hm-lilita), var(--font-hm-bowlby), cursive, sans-serif;
+}
+
+.hm-font-condensed {
+  font-family: var(--font-hm-oswald), var(--font-hm-dm), sans-serif;
+}
+
+.hm-font-serif {
+  font-family: var(--font-hm-serif), Georgia, serif;
+}
+
+.hm-nav-link {
+  position: relative;
+  color: #f3efe4;
+  transition: color 0.15s ease;
+}
+
+.hm-nav-link:hover {
+  color: #ffd447;
+}
+
+.hm-nav-link-active {
+  color: #ffd447;
+}
+
+.hm-nav-link-active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -6px;
+  height: 2.5px;
+  border-radius: 999px;
+  background-color: #ffd447;
+}
+
+.hm-hero-text-shadow {
+  text-shadow: 0 2px 10px rgba(4, 18, 10, 0.85), 0 1px 3px rgba(0, 0, 0, 0.9);
+}
+
+.hm-cream-panel {
+  background: linear-gradient(180deg, #f9ebd0 0%, #f5e1ba 100%);
+  color: #162317;
+  border: 1.5px solid rgba(139, 120, 74, 0.35);
+  box-shadow: 0 10px 28px rgba(4, 18, 10, 0.35);
+}
+
+.hm-dark-card {
+  background: linear-gradient(180deg, #0b2d1c 0%, #072013 100%);
+  border: 1.5px solid #496638;
+  box-shadow: 0 10px 26px rgba(4, 16, 9, 0.45);
+}
+
+.hm-heart-glow {
+  filter: drop-shadow(0 0 8px rgba(240, 24, 121, 0.85))
+    drop-shadow(0 0 18px rgba(240, 24, 121, 0.45));
+}
+
+.hm-phone-shell {
+  background: linear-gradient(145deg, #25292c 0%, #0d1012 45%, #1c2023 100%);
+  border: 2.5px solid #3f4448;
+  box-shadow:
+    0 24px 50px rgba(3, 14, 8, 0.72),
+    inset 0 0 0 1.5px rgba(255, 255, 255, 0.14);
+}
+
+.hm-lower-band {
+  background: linear-gradient(
+    180deg,
+    #082a19 0%,
+    #d5be90 8%,
+    #e5d0a4 52%,
+    #cbb383 94%,
+    #082a19 100%
+  );
+}
+
+.hm-cta-pill-pink {
+  background: linear-gradient(180deg, #f62b89 0%, #d41169 100%);
+  border: 1.5px solid rgba(255, 212, 71, 0.55);
+  box-shadow: 0 6px 18px rgba(240, 24, 121, 0.4);
+}
+
+.hm-cta-pill-green {
+  background: linear-gradient(180deg, #11432a 0%, #0b2c1b 100%);
+  border: 1.5px solid #70b94b;
+  box-shadow: 0 4px 12px rgba(4, 18, 10, 0.45);
+}
+
+.hm-cta-pill-purple {
+  background: linear-gradient(180deg, #62269e 0%, #451675 100%);
+  border: 1.5px solid #a875db;
+  box-shadow: 0 4px 12px rgba(20, 6, 36, 0.5);
 }

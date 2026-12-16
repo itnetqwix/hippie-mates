@@ -1,5 +1,5 @@
-import { LandingPageClient } from "@/components/LandingPageClient";
+import { HippieMatesNewPage } from "@/components/new-landing/HippieMatesNewPage";
 
 export default function HomePage() {
-  return <LandingPageClient />;
+  return <HippieMatesNewPage />;
 }

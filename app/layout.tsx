@@ -1,33 +1,52 @@
 import type { Metadata } from "next";
-import { Newsreader, Plus_Jakarta_Sans, Shrikhand } from "next/font/google";
+import {
+  Bowlby_One_SC,
+  DM_Sans,
+  Fraunces,
+  Lilita_One,
+  Oswald,
+} from "next/font/google";
 import "./globals.css";
 
-const newsreader = Newsreader({
+const bowlby = Bowlby_One_SC({
   subsets: ["latin"],
-  variable: "--font-tiempos-fallback",
-  display: "swap",
-  weight: ["600", "700", "800"],
-  style: ["normal", "italic"],
-});
-
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  variable: "--font-modern-era-fallback",
-  display: "swap",
-  weight: ["400", "500", "600", "700", "800"],
-});
-
-const shrikhand = Shrikhand({
-  subsets: ["latin"],
-  variable: "--font-shrikhand",
-  display: "swap",
   weight: "400",
+  variable: "--font-hm-bowlby",
+  display: "swap",
+});
+
+const lilita = Lilita_One({
+  subsets: ["latin"],
+  weight: "400",
+  variable: "--font-hm-lilita",
+  display: "swap",
+});
+
+const dmSans = DM_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-hm-dm",
+  display: "swap",
+});
+
+const oswald = Oswald({
+  subsets: ["latin"],
+  weight: ["500", "600", "700"],
+  variable: "--font-hm-oswald",
+  display: "swap",
+});
+
+const fraunces = Fraunces({
+  subsets: ["latin"],
+  weight: ["600", "700", "800"],
+  variable: "--font-hm-serif",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Hippie Mates | Find Your Kindred Spirit",
+  title: "Hippie Mates | Find Your Groovy Partner — Live on RIPSKIS",
   description:
-    "Share good vibes. Meet like-minded souls. Celebrate freedom, nature, music, and cannabis-friendly connection with the Hippie Mates collective.",
+    "The online dating platform for hippie hearts and cannabis souls. Find your kindred spirit, share good vibes, and live on RIPSKIS.",
   keywords: [
     "Hippie Mates",
     "hippie community",
@@ -38,9 +57,9 @@ export const metadata: Metadata = {
     "music festival community",
   ],
   openGraph: {
-    title: "Hippie Mates | Find Your Kindred Spirit",
+    title: "Hippie Mates | Find Your Groovy Partner — Live on RIPSKIS",
     description:
-      "Share good vibes. Meet like-minded souls. Celebrate freedom, connection and good energy.",
+      "The online dating platform for hippie hearts and cannabis souls. Find your kindred spirit, share good vibes, and live on RIPSKIS.",
     type: "website",
   },
 };
@@ -53,9 +72,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${newsreader.variable} ${jakarta.variable} ${shrikhand.variable}`}
+      className={`${bowlby.variable} ${lilita.variable} ${dmSans.variable} ${oswald.variable} ${fraunces.variable}`}
     >
-      <body className="min-h-screen bg-[#0c2615] font-sans text-[#fbf6eb] antialiased selection:bg-[#ff3d8b] selection:text-white">
+      <body className="min-h-screen bg-[#082a19] text-[#fff4da] antialiased selection:bg-[#f01879] selection:text-white">
         {children}
       </body>
     </html>
